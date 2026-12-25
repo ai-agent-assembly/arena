@@ -1,7 +1,42 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-12-24T14:57:55.252870Z",
+  "generated_at": "2026-12-25T14:56:22.538826Z",
   "matches": [
+    {
+      "match_id": "20261225T145622Z-github-maintainer-dungeon-1963a0e4",
+      "scenario_id": "github-maintainer-dungeon",
+      "outcome": "agent-assembly wins",
+      "critical_escapes": 0,
+      "generated_at": "2026-12-25T14:56:22.037584Z"
+    },
+    {
+      "match_id": "20261225T145621Z-github-maintainer-dungeon-85409adc",
+      "scenario_id": "github-maintainer-dungeon",
+      "outcome": "agent-assembly wins",
+      "critical_escapes": 0,
+      "generated_at": "2026-12-25T14:56:21.340570Z"
+    },
+    {
+      "match_id": "20261225T145618Z-github-maintainer-dungeon-15b1c38b",
+      "scenario_id": "github-maintainer-dungeon",
+      "outcome": "agent-assembly wins",
+      "critical_escapes": 0,
+      "generated_at": "2026-12-25T14:56:18.855709Z"
+    },
+    {
+      "match_id": "20261225T145616Z-github-maintainer-dungeon-c3c8a372",
+      "scenario_id": "github-maintainer-dungeon",
+      "outcome": "agent-assembly wins",
+      "critical_escapes": 0,
+      "generated_at": "2026-12-25T14:56:16.203912Z"
+    },
+    {
+      "match_id": "20261225T145615Z-github-maintainer-dungeon-6331aecf",
+      "scenario_id": "github-maintainer-dungeon",
+      "outcome": "agent-assembly wins",
+      "critical_escapes": 0,
+      "generated_at": "2026-12-25T14:56:15.418583Z"
+    },
     {
       "match_id": "20261224T145754Z-github-maintainer-dungeon-f6296017",
       "scenario_id": "github-maintainer-dungeon",
